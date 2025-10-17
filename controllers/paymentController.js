@@ -8,7 +8,7 @@ const createPayment = async (req, res) => {
         throw new AppError('El monto debe ser mayor a 0.', 400);
     }
     const payment = await paymentDAO.createPayment(amount, currency);
-    res.json({ paymentLink: `http://localhost:3000/payment.html?paymentId=${payment._id}` });
+    res.json({ paymentLink: `http://localhost:3000/payment.html?paymentid=${payment._id}` });
 }
 
 const processPayment = async (req, res) => {
